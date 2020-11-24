@@ -1,0 +1,1 @@
+HEX does not collect any personal data and does not send it anywhere in any way shape or form.
